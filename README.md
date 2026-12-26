@@ -19,7 +19,7 @@
 
 Computer science graduate and backend-leaning full-stack developer in Budapest 📍<br>
 I build applications front to back: data models, APIs, the parts that have to be correct ⚙️<br>
-Now I'm moving into applied AI and robots 🤖, with a master's at ELTE and KTH on a full scholarship 🎓
+Now I'm moving into applied AI and robots 🤖, with a master's at ELTE and KTH on a full tuition scholarship 🎓
 
 ---
 
